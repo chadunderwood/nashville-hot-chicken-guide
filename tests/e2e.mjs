@@ -32,7 +32,7 @@ for (const path of [...htmlPages, ...assets]) {
 }
 
 const json = await (await fetch(BASE + "/data/venues.json")).json();
-ok("json 16 venues", json.venues.length === 16, String(json.venues.length));
+ok("json 18 venues", json.venues.length === 18, String(json.venues.length));
 
 const browser = await chromium.launch({
   executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -68,7 +68,7 @@ function clearErrors() {
   const names = featured.map((f) => f.name).sort();
   ok(
     "home featured names",
-    names.join("|") === "Bolton's Famous Hot Chicken & Fish|Prince's Hot Chicken|Red's 615 Kitchen",
+    names.join("|") === "Bolton's Famous Hot Chicken & Fish|Prince's Hot Chicken South|Red's 615 Kitchen",
     names.join("|")
   );
   ok("home h1", (await page.textContent("h1")).includes("Hot chicken"));
@@ -90,15 +90,15 @@ function clearErrors() {
   await page.goto(BASE + "/venues.html", { waitUntil: "networkidle" });
   await page.waitForSelector("[data-grid] .card");
   let count = await page.textContent("[data-count]");
-  ok("listing 16 of 16", count.includes("Showing 16 of 16"), count);
+  ok("listing 18 of 18", count.includes("Showing 18 of 18"), count);
 
   const cards = await page.$$eval("[data-grid] .card", (els) => els.length);
-  ok("listing 16 cards", cards === 16, String(cards));
+  ok("listing 18 cards", cards === 18, String(cards));
 
   await page.goto(BASE + "/venues.html?spice=5", { waitUntil: "networkidle" });
   await page.waitForSelector("[data-grid] .card");
   count = await page.textContent("[data-count]");
-  ok("spice=5 is 3 of 16", count.includes("Showing 3 of 16"), count);
+  ok("spice=5 is 3 of 18", count.includes("Showing 3 of 18"), count);
   const firePressed = await page.getAttribute('[data-spice="5"]', "aria-pressed");
   ok("fire chip pressed", firePressed === "true", firePressed);
 
@@ -107,19 +107,19 @@ function clearErrors() {
   const q = await page.evaluate(() => location.search);
   ok("query spice=5&price=2", q === "?spice=5&price=2", q);
   count = await page.textContent("[data-count]");
-  ok("spice=5&price=2 is 3", count.includes("Showing 3 of 16"), count);
+  ok("spice=5&price=2 is 3", count.includes("Showing 3 of 18"), count);
 
   await page.goto(BASE + "/venues.html?spice=1&price=3", { waitUntil: "networkidle" });
   await page.waitForSelector("[data-empty].show");
   count = await page.textContent("[data-count]");
-  ok("empty state 0 of 16", count.includes("Showing 0 of 16"), count);
+  ok("empty state 0 of 18", count.includes("Showing 0 of 18"), count);
   const emptyVisible = await page.isVisible("[data-empty]");
   ok("empty copy visible", emptyVisible);
 
   await page.click("[data-empty] [data-clear]");
   await page.waitForFunction(() => document.querySelector("[data-grid] .card"));
   count = await page.textContent("[data-count]");
-  ok("clear restores 16", count.includes("Showing 16 of 16"), count);
+  ok("clear restores 18", count.includes("Showing 18 of 18"), count);
   const clearedQ = await page.evaluate(() => location.search);
   ok("clear drops query", clearedQ === "", clearedQ);
 
@@ -127,7 +127,7 @@ function clearErrors() {
   await page.click('[data-price="1"]');
   await page.waitForFunction(() => location.search.includes("spice=4"));
   count = await page.textContent("[data-count]");
-  ok("spice=4&price=1 is 1", count.includes("Showing 1 of 16"), count);
+  ok("spice=4&price=1 is 1", count.includes("Showing 1 of 18"), count);
   const only = await page.textContent("[data-grid] h3");
   ok("Mack's is $ XHot", only.includes("Mack"), only);
 
@@ -141,15 +141,15 @@ function clearErrors() {
   // open a venue, then back
   await page.goto(BASE + "/venues.html?spice=5", { waitUntil: "networkidle" });
   await page.waitForSelector("[data-grid] .card");
-  await page.click('[href*="boltons-east-nashville"]');
+  await page.click('[href*="boltons"]');
   await page.waitForSelector(".detail-hero h1");
   const title = await page.textContent(".detail-hero h1");
   ok("detail Bolton's", title.includes("Bolton"), title);
   const maps = await page.getAttribute(".detail-hero a[href*='maps.google.com']", "href");
   ok("maps link present", maps && maps.includes("624") && maps.includes("Main"), maps);
-  const backHref = await page.getAttribute("main a[href^='venues.html']", "href");
-  ok("back href keeps spice=5", backHref === "venues.html?spice=5", backHref);
-  await page.click("main a[href^='venues.html']");
+  const backHref = await page.getAttribute("main a[data-back], main a[href*='venues.html']", "href");
+  ok("back href keeps spice=5", backHref && backHref.includes("venues.html") && backHref.includes("spice=5"), backHref);
+  await page.click("main a[data-back], main a[href*='venues.html']");
   await page.waitForSelector("[data-grid] .card");
   const backQ = await page.evaluate(() => location.search);
   ok("back keeps spice=5", backQ === "?spice=5", backQ);
@@ -164,7 +164,7 @@ function clearErrors() {
 {
   const { context, page } = await newPage();
   for (const v of data.venues) {
-    await page.goto(BASE + "/venue.html?slug=" + encodeURIComponent(v.slug), {
+    await page.goto(BASE + "/venues/" + encodeURIComponent(v.slug) + "/", {
       waitUntil: "networkidle",
     });
     await page.waitForSelector(".detail-hero h1, .page-status, .dek");
@@ -186,7 +186,7 @@ function clearErrors() {
   const about = await page.textContent("[data-about]");
   ok("about copy loaded", about && about.includes("Prince"), about?.slice(0, 80));
   const cov = await page.textContent("[data-coverage]");
-  ok("coverage 16 + Aug 2026", cov.includes("16 venues") && cov.includes("August 2026"), cov);
+  ok("coverage 18 + Aug 2026", cov.includes("18 venues") && cov.includes("August 2026"), cov);
   ok("about console clean", errors.length === 0, errors.join("; "));
   await context.close();
   clearErrors();
@@ -268,7 +268,7 @@ for (const view of viewChecks) {
     latency: 150,
   });
   const timings = {};
-  for (const path of ["/", "/venues.html", "/venue.html?slug=princes-hot-chicken-south", "/about.html"]) {
+  for (const path of ["/", "/venues.html", "/venues/princes-south/", "/about.html"]) {
     const start = Date.now();
     await page.goto(BASE + path, { waitUntil: "load" });
     const loadMs = Date.now() - start;

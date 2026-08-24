@@ -1,0 +1,579 @@
+{
+  "meta": {
+    "site": "Nashville Hot Chicken Guide",
+    "task": "t_917994b2",
+    "as_of": "2026-08-24",
+    "route": "/venues/{slug}/",
+    "rule": "One v1 page per locked pages[] row from t_8bfd2120. Related doors stay on the parent page.",
+    "page_count": 18
+  },
+  "sources": {
+    "1": {
+      "title": "The Best Places to Eat Nashville Hot Chicken in its Hometown",
+      "url": "https://nashville.eater.com/maps/best-hot-chicken-nashville",
+      "publisher": "Eater Nashville"
+    },
+    "2": {
+      "title": "The Nashville Hot Chicken Power Rankings",
+      "url": "https://www.theinfatuation.com/nashville/guides/best-hot-chicken-restaurants-nashville",
+      "publisher": "The Infatuation"
+    },
+    "3": {
+      "title": "The Best Hot Chicken in Nashville",
+      "url": "https://www.bonappetit.com/story/best-hot-chicken-nashville",
+      "publisher": "Bon Appétit"
+    },
+    "4": {
+      "title": "Locations — Prince's Hot Chicken",
+      "url": "https://www.princeshotchicken.com/locations",
+      "publisher": "Prince's Hot Chicken"
+    },
+    "5": {
+      "title": "Pepperfire",
+      "url": "https://www.pepperfirehotchicken.com",
+      "publisher": "Pepperfire"
+    },
+    "6": {
+      "title": "400 Degrees Hot Chicken",
+      "url": "https://www.400degreeshotchicken.com",
+      "publisher": "400 Degrees"
+    },
+    "7": {
+      "title": "Visit — Party Fowl",
+      "url": "https://partyfowl.com/locations",
+      "publisher": "Party Fowl"
+    },
+    "8": {
+      "title": "Bishop's Meat and Three",
+      "url": "https://www.bishopsmeat3.com",
+      "publisher": "Bishop's Meat and Three"
+    },
+    "9": {
+      "title": "Red's Hot Chicken",
+      "url": "https://redshotchicken.com",
+      "publisher": "Red's Hot Chicken"
+    },
+    "10": {
+      "title": "Helen's Hot Chicken",
+      "url": "https://www.helensnashville.com",
+      "publisher": "Helen's Hot Chicken"
+    },
+    "11": {
+      "title": "Germantown — Waldo's Chicken and Beer",
+      "url": "https://waldoschicken.com/germantown",
+      "publisher": "Waldo's Chicken and Beer"
+    },
+    "12": {
+      "title": "Locations — BJ Hot Chicken",
+      "url": "https://bjhotchicken.com/locations.html",
+      "publisher": "BJ Hot Chicken"
+    },
+    "13": {
+      "title": "About Us | Hattie B's",
+      "url": "https://hattieb.com/about-us",
+      "publisher": "Hattie B's"
+    },
+    "14": {
+      "title": "GrandDaddy's Famous Hot Chicken",
+      "url": "https://www.granddaddysfamoushotchicken.com",
+      "publisher": "GrandDaddy's Famous Hot Chicken"
+    },
+    "16": {
+      "title": "Locations | Hattie B's",
+      "url": "https://hattieb.com/locations",
+      "publisher": "Hattie B's"
+    },
+    "17": {
+      "title": "America's Classic: Prince's Hot Chicken Shack",
+      "url": "https://www.jamesbeard.org/stories/americas-classic-princes-hot-chicken-shack",
+      "publisher": "James Beard Foundation"
+    },
+    "18": {
+      "title": "The Best Restaurant in South Nashville | NOW IN SMYRNA!",
+      "url": "https://subculturecafe.com",
+      "publisher": "Subculture Cafe"
+    },
+    "19": {
+      "title": "Moore's Spicy Fried Chicken",
+      "url": "https://nashville.eater.com/venue/89035/moore-s-spicy-fried-chicken",
+      "publisher": "Eater Nashville"
+    },
+    "20": {
+      "title": "Slow Burn Hot Chicken",
+      "url": "https://nashville.eater.com/venue/42520/slow-burn-hot-chicken",
+      "publisher": "Eater Nashville"
+    },
+    "21": {
+      "title": "Slow Burn Starts Slinging Hot Chicken Breakfast Burritos in East Nashville",
+      "url": "https://nashville.eater.com/2020/2/3/21120288/slow-burn-open-east-nashville",
+      "publisher": "Eater Nashville"
+    },
+    "22": {
+      "title": "Compiled venue content — t_11840b51",
+      "url": "/Users/chad/.hermes/kanban/workspaces/t_11840b51/nashville-hot-chicken.json",
+      "publisher": "Nashville Hot Chicken Guide research"
+    }
+  },
+  "pages": [
+    {
+      "order": 1,
+      "slug": "reds-615-kitchen",
+      "name": "Red's 615 Kitchen",
+      "also_known_as": ["Red's Hot Chicken", "Red's 615 Chicken"],
+      "address": "115 27th Ave N, Nashville, TN 37203",
+      "phone": "(615) 400-1454",
+      "website": "https://redshotchicken.com",
+      "bucket": "core",
+      "municipality": "Midtown",
+      "county": "Davidson",
+      "format": "Walk-up counter",
+      "status": "open",
+      "why_address": "Only Nashville address. Infatuation ranks this West End walk-up #1 in the city.",
+      "hours": "Wed–Thu 11a–3p. Fri 11a–4p. Sat 11a–6p. Sun 11a–4p. Closed Mon–Tue. Hours from the August 2026 compiled file; official site lists the address, not a full grid.",
+      "signature": ["Hot chicken crunchwrap", "Boneless thighs and tenders", "Hot chicken sandwich", "Pimento mac and cheese"],
+      "context": [
+        "Infatuation's August 2025 power ranking puts Red's first in Nashville city limits. The kitchen does not serve bone-in birds. The review credits the breading-to-meat ratio on tenders and boneless thighs, and singles out a seared crunchwrap stuffed with comeback sauce, pimento mac and cheese, and hot chicken. The room is a walk-up window by the Parthenon; the same write-up notes you can take a beer next door at Springwater.[2]",
+        "Bon Appétit traces the recipe to chef Eric “Red” White, who sold from a truck in 2017 and later attached a screened shack to Springwater. The chicken starts in a 36-hour buttermilk brine, then gets a cayenne-and-smoked-paprika oil. The hangover wrap is tenders, pickles, bacon, pimento mac, and a rémoulade-like comeback sauce.[3]",
+        "Eater lists the shop as Red's 615 Kitchen at 115 27th Ave N and describes the same 36-hour buttermilk-and-hot-sauce brine, a two-hour rest, fry-to-order, and a lard-cut Nashville seasoning. Comeback sauce and slaw go on the sandwich; the crunchwrap is hot chicken, pickles, and pimento mac.[1]",
+        "The official site confirms 115 27th Avenue North and names heat rungs Southern, Mild, Medium, Hot, and Nashville Fire. Chef copy on that page matches the Nashville-native / 15-year story used by the guides.[9]"
+      ],
+      "related": [],
+      "source_ids": ["2", "3", "9", "1", "22"]
+    },
+    {
+      "order": 2,
+      "slug": "brave-idiot",
+      "name": "Brave Idiot",
+      "also_known_as": [],
+      "address": "922 Main St, Nashville, TN 37206",
+      "phone": null,
+      "website": "https://www.braveidiot.com",
+      "bucket": "core",
+      "municipality": "East Nashville",
+      "county": "Davidson",
+      "format": "Permanently parked truck",
+      "status": "open",
+      "why_address": "Permanently parked at No Quarter. Eater, Infatuation, and Bon Appétit all treat 922 Main St as a destination, so this truck stays on the v1 page list.",
+      "hours": "Thu–Fri 3p–8p. Sat 12p–5p. Sun 11a–3p. Closed Mon–Wed. Hours from the August 2026 compiled file.",
+      "signature": ["Hot chicken sandwich (levels 1–10)", "Chicken tenders", "Smashburgers", "House pimento cheese"],
+      "context": [
+        "Infatuation ranks Brave Idiot #2. It is a permanently parked truck behind No Quarter in East Nashville. The review cites high-quality cuts, crisp skin, spice you can taste without a full face-melt, and a cat-photo discount.[2]",
+        "Bon Appétit names chef Dylan Field, ten spice levels, and a warning that anything above eight lives up to the truck's name. The hot chicken sandwich is a large fried thigh on a Charpier's bun with pimento cheese and sweet pepper relish. Same cat-photo discount (10 percent).[3]",
+        "Eater's May 2025 map update adds Brave Idiot as a new entry and calls it a stellar food truck.[1]"
+      ],
+      "related": [],
+      "source_ids": ["1", "2", "3", "22"]
+    },
+    {
+      "order": 3,
+      "slug": "400-degrees",
+      "name": "400 Degrees",
+      "also_known_as": ["400 Degrees Hot Chicken"],
+      "address": "3704 Clarksville Pike, Nashville, TN 37218",
+      "phone": null,
+      "website": "https://www.400degreeshotchicken.com",
+      "bucket": "core",
+      "municipality": "North Nashville",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Official pickup shop and Infatuation #3. The BNA counter is a related door, not a second v1 page.",
+      "hours": "Tue–Fri 11a–3p. Closed Sat–Mon. Hours from the August 2026 compiled file; official homepage is an order cart.",
+      "signature": ["Leg quarter", "Breast quarter", "Wings", "Hot fish"],
+      "context": [
+        "Infatuation says 400 Degrees began as an homage to Prince's and now deep-fries instead of pan-frying. Heat is sold as 0, 100, 200, 400, plus an 800 option. The play is the leg quarter with fries. The crust mix is cayenne, paprika, allspice, garlic, and cumin.[2]",
+        "Bon Appétit credits owner Aqui Simpson Hines, who opened in 2006 after a childhood Prince's habit. Heat runs from 0° to a habanero 400°, with off-menu 500° (ghost), 800° (scorpion), and 900° (Carolina Reaper). The dining room is painted; one bathroom mural is a toilet throwing orange flame.[3]",
+        "Eater keeps 400 Degrees on the hometown map and notes the airport counter as a second door.[1] Official site is the order cart at 400degreeshotchicken.com.[6]"
+      ],
+      "related": [
+        "BNA airport counter — Eater airport guide and the hometown map list it as a second door, not a second v1 page.[1]"
+      ],
+      "source_ids": ["1", "2", "3", "6", "22"]
+    },
+    {
+      "order": 4,
+      "slug": "boltons",
+      "name": "Bolton's Famous Hot Chicken & Fish",
+      "also_known_as": ["Bolton's Spicy Chicken & Fish"],
+      "address": "624 Main St, Nashville, TN 37206",
+      "phone": "(615) 254-8015",
+      "website": "https://www.boltonsspicy.com/",
+      "bucket": "core",
+      "municipality": "East Nashville",
+      "county": "Davidson",
+      "format": "Counter / takeout window",
+      "status": "open",
+      "why_address": "Historic East Nashville shack. All three published guides use 624 Main St.",
+      "hours": "Sun–Thu 11a–8p. Fri–Sat 11a–10:30p. Hours from the August 2026 compiled file.",
+      "signature": ["Leg quarter on white bread", "Hot catfish", "Wings", "Chicken on a stick"],
+      "context": [
+        "Eater calls Bolton's one of Nashville's most famous hot-chicken rooms, named for late founder Bolton Polk, open more than 20 years. The chicken is the draw; the same card tells you not to skip the hot fish sandwich or sides like baked beans and potato salad. Pin: 624 Main St.[1]",
+        "Infatuation ranks it #4. No slogan spice names — worn tables and a takeout window, more than 25 years. It used to sit at #1 on that list; the review says consistency slipped after Dollye (widow of Bolton Matthews) left. Heat is the thing they still get right: a dry rub, so “medium” reads like max heat elsewhere. Hot fish is still “the best in town.”[2]",
+        "Bon Appétit treats Bolton's as the sequel to Prince's. Bolton Matthews and Dollye Graham-Matthews opened in 1997 on a recipe from uncle Bolton Polk, who had worked at Prince's. An intense dry rub goes on before and after the fry. The building is a squat white cinder-block box with red trim. Menu is bone-in chicken and tenders; hot catfish or whiting uses the same crust. “Mild” is already spicy.[3]"
+      ],
+      "related": [],
+      "source_ids": ["1", "2", "3", "22"]
+    },
+    {
+      "order": 5,
+      "slug": "hattie-bs-melrose",
+      "name": "Hattie B's Hot Chicken",
+      "also_known_as": [],
+      "address": "2222 8th Ave S, Nashville, TN 37204",
+      "phone": "(615) 678-4794",
+      "website": "https://hattieb.com",
+      "bucket": "core",
+      "municipality": "Melrose",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Infatuation's preferred Nashville storefront. Midtown (112 19th Ave S) is the original shack and stays a related address.",
+      "hours": "Confirm on hattieb.com before you go. The August 2026 compiled file published Midtown hours (Sun–Thu 10:45a–10p, Fri–Sat 10:45a–12a), not a Melrose-only grid.",
+      "signature": ["Hot chicken sandwich", "Bone-in quarter and half bird", "Pimento mac and cheese", "Dirty Bird Fries", "Banana pudding"],
+      "context": [
+        "Infatuation ranks Hattie B's #5 and tells you to go to Melrose. The write-up grants consistent cooking, a long spice ladder, tourist lines, and still-good chicken.[2]",
+        "Bon Appétit traces the brand to Nick Bishop Sr. and Nick Bishop Jr., who put hot chicken on the Franklin meat-and-three in 2007-era Bishop's, then opened a Midtown shack in 2012 and expanded to Chicago, Dallas, and Las Vegas. The spice blend includes brown sugar, so the bird reads a touch sweet. Sides named: pimento mac, bacon-cheddar grits.[3]",
+        "Official About page: Bishop's Meat & 3 opened in Franklin after Nick Sr. tried to retire in 2006; father and son built a spice blend; Hattie B's debuted August 9, 2012, “just off Broadway.” The company says it does not franchise.[13]",
+        "Eater's map still pins the Midtown original at 112 19th Ave S and notes several Music City rooms plus a national footprint. Heat runs Southern Style to Shut The Cluck Up (ghost pepper). Banana pudding is the closer.[1]"
+      ],
+      "related": [
+        "112 19th Ave S, Nashville, TN 37203 — Midtown original; Eater pin and official origin story.[1][13]"
+      ],
+      "source_ids": ["2", "3", "13", "1", "16"]
+    },
+    {
+      "order": 6,
+      "slug": "princes-south",
+      "name": "Prince's Hot Chicken South",
+      "also_known_as": ["Prince's Hot Chicken", "Prince's Hot Chicken Shack"],
+      "address": "5814 Nolensville Pike, Nashville, TN 37211",
+      "phone": "(615) 810-9388",
+      "website": "https://www.princeshotchicken.com/locations",
+      "bucket": "core",
+      "municipality": "South Nashville",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Official South location. James Beard America's Classic. Infatuation prefers Nolensville Pike over Assembly or BNA.",
+      "hours": "Mon–Sat 11a–10p. Closed Sunday. Official locations page.[4]",
+      "signature": ["Bone-in hot chicken on white bread", "Hot chicken sandwich", "Chicken tenders", "Coleslaw and crinkle-cut fries"],
+      "context": [
+        "There is no hot chicken without Prince's. Bon Appétit repeats the Thornton Prince revenge story, the 1945 BBQ Chicken Shack, and André Prince Jeffries dropping “BBQ” after she took over in 1980. The recipe is unchanged and undisclosed. South Nashville is the flagship; downtown and BNA are extra doors. Spice can border on face-melting.[3]",
+        "The James Beard Foundation named Prince's an America's Classic. Thornton Prince and his brothers had the process by the mid-1930s. Jeffries brines, flours, fries to order, and slathers a secret spice layer. Mild is still hot; extra hot is for people who ignore their digestive tract. The chicken “burns you twice.” Pickles and white bread are the life rafts.[17]",
+        "Infatuation ranks Prince's #7. Tenders are usually seasoned, crunchy, and moist; the sandwich gets a sweet-heat sauce. Inconsistency (dry, over-salted plates) is why it is not higher. Order tenders by the piece at different heats. Nolensville Pike is the preferred door.[2]",
+        "Eater calls it the granddaddy, 70-plus years, James Beard Classic. André Prince Jeffries still runs the South shack plus Assembly Food Hall (often a shorter line, second floor). Extra doors: BNA, Geodis Park, Tanger Outlets, plus Greenville, SC and Knoxville inside YeeHaw.[1]",
+        "Official locations: South at 5814 Nolensville Pike; Assembly 5055 Broadway; Tanger 4060 Cane Ridge Parkway; BNA Gate C/D; Jefferson Street coming soon.[4]"
+      ],
+      "related": [
+        "5055 Broadway, Nashville, TN 37203 — Assembly Food Hall.[4]",
+        "4060 Cane Ridge Parkway, Nashville, TN 37013 — Tanger Outlets.[4]",
+        "Nashville International Airport, Gate C/D.[4][1]",
+        "Jefferson Street — official: coming soon, not a page.[4]"
+      ],
+      "source_ids": ["1", "2", "3", "4", "17"]
+    },
+    {
+      "order": 7,
+      "slug": "pepperfire",
+      "name": "Pepperfire",
+      "also_known_as": ["Pepperfire Hot Chicken"],
+      "address": "5104 Centennial Blvd, Nashville, TN 37209",
+      "phone": null,
+      "website": "https://www.pepperfirehotchicken.com",
+      "bucket": "core",
+      "municipality": "The Nations",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Official address is 5104 C Centennial Blvd (suite C).",
+      "hours": "Tuesday–Saturday 11a–9p. Closed Sunday–Monday. Official homepage.[5]",
+      "signature": ["Tender Royale", "Barn Burner half chicken", "Hot chicken sandwich", "Green chili mac and cheese"],
+      "context": [
+        "Official site: established 2010, 5104 C Centennial Blvd, dine-in / pickup / delivery, Tuesday–Saturday 11a–9p.[5]",
+        "Bon Appétit: Isaac Beard spent nearly a decade studying Nashville birds before opening in 2010. Spice is rust-colored and dimensional, not only fire. Six heats from no-heat “Chicken” to “No Refunds.” Must-order is the Tender Royale — brined tenders, optional Carolina Reaper oil, on a deep-fried grilled pepper-jack sandwich.[3]",
+        "Infatuation ranks it #8. The shop moved from East Nashville to the Nations; some regulars say quality dipped. Skin can go greasy on off days. Heat does not tingle until you go above a four. Green chili mac and banana pudding get extra credit; there is now an expanded dining room.[2]",
+        "Eater keeps Pepperfire on the hometown map.[1]"
+      ],
+      "related": [],
+      "source_ids": ["1", "2", "3", "5"]
+    },
+    {
+      "order": 8,
+      "slug": "lillys-hot-chicken",
+      "name": "Lilly's Hot Chicken",
+      "also_known_as": [],
+      "address": "900 Rosa L Parks Blvd, Nashville, TN 37219",
+      "phone": null,
+      "website": null,
+      "bucket": "core",
+      "municipality": "Germantown",
+      "county": "Davidson",
+      "format": "Named stall (Nashville Farmers' Market)",
+      "status": "open",
+      "why_address": "Named stall inside Nashville Farmers' Market. Eligible under the food-hall rule. Infatuation #8.",
+      "hours": "Follows Farmers' Market stall hours. Confirm at the market before you go.",
+      "signature": ["Fried leg quarters", "Crispy cayenne skin pieces"],
+      "context": [
+        "Infatuation is the published source that ranks Lilly's. The stall sits inside Nashville Farmers' Market. Fried leg quarters are compared to a dark-side Renaissance Faire bird. Heats run mild to “fear da reaper”; anything above the lowest rung burns. Three bites in, nose-to-neck fire lasts at least 30 minutes. The best part is the oily cayenne skin flakes that fall off the bird.[2]"
+      ],
+      "related": [],
+      "source_ids": ["2"]
+    },
+    {
+      "order": 9,
+      "slug": "bj-hot-chicken-nashville",
+      "name": "BJ Hot Chicken",
+      "also_known_as": [],
+      "address": "818 Murfreesboro Pike, Nashville, TN 37217",
+      "phone": null,
+      "website": "https://bjhotchicken.com/locations.html",
+      "bucket": "core",
+      "municipality": "Murfreesboro Pike",
+      "county": "Davidson",
+      "format": "Counter",
+      "status": "open",
+      "why_address": "Infatuation #9 and the flagship street address on the official locations page.",
+      "hours": "Daily 11a–9p. Official locations page.[12]",
+      "signature": ["Hot chicken plates", "Tenders", "Party packs", "Hot catfish sandwich"],
+      "context": [
+        "Infatuation ranks BJ last of its nine in-city spots. Useful after you land (near BNA) or when you want strip-mall parking. The room reads corporate fast-casual. Heat, even at the top, does not push hard. The hot catfish sandwich — two pieces of breaded, lightly spiced fish — “carries the whole damn menu.”[2]",
+        "Official locations.html lists 818 Murfreesboro Pike first, daily 11a–9p, plus other Middle Tennessee doors.[12]"
+      ],
+      "related": [
+        "4834 Nolensville Pike, Nashville, TN 37211 — official second Nashville door.[12]",
+        "251 W Main St Suite 101, Hendersonville, TN 37075.[12]",
+        "109 N Cumberland St, Lebanon, TN 37087.[12]",
+        "1984 Providence Pkwy #101, Mt. Juliet, TN 37122.[12]",
+        "120 Rivergate Parkway, Goodlettsville, TN 37072.[12]"
+      ],
+      "source_ids": ["2", "12"]
+    },
+    {
+      "order": 10,
+      "slug": "helens-hot-chicken",
+      "name": "Helen's Hot Chicken",
+      "also_known_as": [],
+      "address": "1801 Jefferson St Ste 101, Nashville, TN 37208",
+      "phone": "(615) 964-7331",
+      "website": "https://www.helensnashville.com",
+      "bucket": "core",
+      "municipality": "North Nashville",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Bon Appétit plus the current official / order pages pin Jefferson Street.",
+      "hours": "Sun 11a–5p. Mon–Thu 11a–8p. Fri–Sat 11a–9p. Official homepage.[10]",
+      "signature": ["Leg quarter on white bread", "Hot chicken sandwich", "Gizzards", "Helen's Revenge"],
+      "context": [
+        "Bon Appétit: Jeremy Mallard and LaSonya Morrow started Helen's — named for Mallard's grandmother — in 2008 from a trailer on Rosa Parks Boulevard, then a brick-and-mortar, then historic Jefferson Street, plus a Vanderbilt-edge outpost. Order the whole leg quarter on white bread with pickles. Regulars add fried okra and gizzards. The blond crust looks mild; “Hot” is plenty and “Hella” can blow the lid. Helen's Revenge is a Carolina Reaper and ghost-pepper paste, free if you finish it in five minutes.[3]",
+        "Official site: 1801 Jefferson St #101, near Fisk and Meharry. Fried to order. Heat from plain to Helen's Revenge (Reapers and ghost peppers, no refunds). Google 4.6 is the number they print.[10]"
+      ],
+      "related": [
+        "Bon Appétit still mentions a Vanderbilt-edge outpost. Confirm that door before you drive; the official homepage we pulled lists only Jefferson Street.[3][10]"
+      ],
+      "source_ids": ["3", "10"]
+    },
+    {
+      "order": 11,
+      "slug": "slow-burn-nashville",
+      "name": "Slow Burn Hot Chicken",
+      "also_known_as": [],
+      "address": "614 18th Ave N, Nashville, TN 37203",
+      "phone": "(615) 610-4535",
+      "website": null,
+      "bucket": "core",
+      "municipality": "North Nashville",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "listed",
+      "why_address": "Current Eater pin. Hendersonville (387 E Main) is permanently closed. Do not use the wireframe Fatherland address.",
+      "hours": "Not published on the Eater venue card we pulled. Call (615) 610-4535 before you drive.",
+      "signature": ["Hot chicken", "Hot fish", "Hot chicken breakfast burritos (historic menu note)"],
+      "context": [
+        "Eater's current venue card pins Slow Burn at 614 18th Ave N, Nashville, TN 37203, phone (615) 610-4535. That is the address this page uses.[20]",
+        "A 2020 Eater opening story describes owners Marlon and Joyce Reed, heat from “sprinkle” to “purgatory,” plus an off-menu “elephant repellant.” Beyond plates of chicken and fish, weekend breakfast ran to omelettes, burritos, donuts, and apple fritters. That piece is about a second room at 726 McFerrin Ave — history, not the current pin.[21]",
+        "The location list records Hendersonville 387 E Main as permanently closed. The wireframe Fatherland / 900 Fatherland address is not used.[20]"
+      ],
+      "related": [
+        "387 E Main, Hendersonville — permanently closed per the locked location list.",
+        "726 McFerrin Ave — 2020 East Nashville room in Eater's archive, not the v1 pin.[21]"
+      ],
+      "source_ids": ["1", "20", "21"]
+    },
+    {
+      "order": 12,
+      "slug": "subculture-nolensville",
+      "name": "Subculture Urban Cuisine and Cafe",
+      "also_known_as": ["Subculture Cafe"],
+      "address": "5737 Nolensville Pike, Nashville, TN 37211",
+      "phone": null,
+      "website": "https://subculturecafe.com",
+      "bucket": "core",
+      "municipality": "South Nashville",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "closed",
+      "why_address": "Eater original. The official site now marks 5737 Nolensville Pike permanently closed. Smyrna is related, not a second v1 page.",
+      "hours": "Permanently closed at this address. Official site, accessed 2026-08-24.[18]",
+      "signature": ["Hot chicken", "Hot chicken ramen", "Hot chicken taco", "Hot chicken and waffles"],
+      "context": [
+        "Eater called Subculture an underrated South Nashville room with flavorful — not only punishing — heat, plus hot chicken in ramen, on a taco, or with waffles. The original sat just south of town, often overshadowed by nearby Prince's. A second shop in Smyrna is mentioned. Eater credits house-baked bread, house sauces, and local / organic ingredients. Pin: 5737 Nolensville Pike.[1]",
+        "The official site, pulled 2026-08-24, still lists 5737 Nolensville Pk and immediately says “Permanently closed,” thanking a nine-year community. Hours: closed. The live room it advertises is 15 N. Lowry St., Smyrna, TN 37167, (615) 267-3339.[18]",
+        "This page stays on the locked 18 because the research list pages the Eater original. It is published as a closed record so the hub is honest."
+      ],
+      "related": [
+        "15 N. Lowry St., Smyrna, TN 37167 — current shop on the official site. Not a second v1 page.[18]"
+      ],
+      "source_ids": ["1", "18"]
+    },
+    {
+      "order": 13,
+      "slug": "granddaddys-joelton",
+      "name": "Granddaddy's Famous Hot Chicken",
+      "also_known_as": ["GrandDaddy's Hot Famous Chicken"],
+      "address": "5546 Clarksville Pike, Joelton, TN 37080",
+      "phone": "(615) 544-4553",
+      "website": "https://www.granddaddysfamoushotchicken.com",
+      "bucket": "core",
+      "municipality": "Joelton",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Joelton is Davidson County, so this is core, not suburb. Official site matches 5546 Clarksville Pike.",
+      "hours": "Official homepage advertises takeout and dine-in but does not print a grid. Call or text (615) 544-4553.",
+      "signature": ["Scratch-made plates", "Hot chicken (official menu via order portal)"],
+      "context": [
+        "Eater includes Granddaddy's on the hometown hot-chicken map as a Joelton stop.[1]",
+        "Official site (accessed 2026-08-24) is live: takeout and dine-in, 5546 Clarksville Pike, Joelton, TN 37080, call or text (615) 544-4553. Ordering is first-party through a Labrador portal. Copy is generic (“fresh ingredients,” “scratch made specials”) and does not publish a heat ladder.[14]",
+        "The August 2026 compiled venue file omitted this shop as unverifiable. The locked location list still requires a page. Status here follows the live official site, not the omit list."
+      ],
+      "related": [],
+      "source_ids": ["1", "14"]
+    },
+    {
+      "order": 14,
+      "slug": "party-fowl-donelson",
+      "name": "Party Fowl",
+      "also_known_as": [],
+      "address": "2620 Lebanon Pike, Nashville, TN 37214",
+      "phone": "615-988-2179",
+      "website": "https://partyfowl.com/locations",
+      "bucket": "core",
+      "municipality": "Donelson",
+      "county": "Davidson",
+      "format": "Full-service restaurant",
+      "status": "open",
+      "why_address": "Official current Nashville nest. Do not page 719 8th Ave S — that Eater pin is stale and is not on the official locations page.",
+      "hours": "Mon–Thu 11a–9p. Fri 11a–10p. Sat 10a–10p. Sun 10a–9p. Hours from the August 2026 compiled file; official visit page lists the Donelson address and phone, not a full grid.",
+      "signature": ["Nashville Hot half bird", "Hot Chicken N' Cheddar", "Hot chicken poutine", "Boozy slushies"],
+      "context": [
+        "Official visit page (2026-08-24): “catch us in donelson, Vanderbilt, and bna airport.” Donelson is 2620 Lebanon Pike, Nashville, TN 37214, 615-988-2179. Vanderbilt 2031 Broadway is marked now open. Ruston, LA is out of the MSA.[7]",
+        "Eater still carries Party Fowl on the hometown map. The locked list discards 719 8th Ave S because that pin is not on the official locations page.[1][7]",
+        "The August 2026 compiled file describes a full-service Donelson room near BNA, heat through Poultrygeist, plus brunch and TVs.[22]"
+      ],
+      "related": [
+        "2031 Broadway, Nashville, TN 37203 — Vanderbilt, official “now open.”[7]",
+        "BNA airport — official list.[7]",
+        "1016 Woodland St, Nashville, TN 37206 — East Nashville, recorded on the locked related-address list; confirm on the official visit page before you send anyone there.[7]",
+        "102 N Homer St, Ruston, LA — out of MSA, never a page.[7]",
+        "719 8th Ave S — stale directory pin. Not paged.[1][7]"
+      ],
+      "source_ids": ["1", "7", "22"]
+    },
+    {
+      "order": 15,
+      "slug": "waldos-germantown",
+      "name": "Waldo's Chicken and Beer",
+      "also_known_as": ["Waldo's Chicken & Beer"],
+      "address": "1120 4th Ave N Ste 103, Nashville, TN 37208",
+      "phone": "615-610-3394",
+      "website": "https://waldoschicken.com/germantown",
+      "bucket": "core",
+      "municipality": "Germantown",
+      "county": "Davidson",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Cited in the t_11840b51 source set. Official Germantown page matches this suite.",
+      "hours": "Sun–Thu 11a–9p. Fri–Sat 11a–10p. Hours from the August 2026 compiled file.",
+      "signature": ["Hot chicken sandwich", "Southern fried quarter", "Cheddar biscuit basket", "Scratch sides"],
+      "context": [
+        "Official Germantown page: 1120 4th Ave North, Suite 103, Nashville, TN 37208, 615-610-3394. The brand is chicken and beer, not a single-product shack.[11]",
+        "Eater, Infatuation, and Bon Appétit do not rank Waldo's on the hometown / power / Taste-of-the-Town lists used to lock this 18. It is on the page list because the compiled venue research included the official Germantown URL.[11][22]",
+        "The locked list asks this page to confirm a Nashville-style oil-paste dish, not just fried chicken. The official Germantown page we pulled does not describe a cayenne-lard paste or a Prince's-style quarter on white bread. The compiled file lists a hot chicken sandwich and a Southern fried quarter and says hot chicken is one lane, not the whole menu.[11][22] Treat this as a Germantown fried-chicken room that sells a hot sandwich, not as a third-guide consensus destination."
+      ],
+      "related": [],
+      "source_ids": ["11", "22"]
+    },
+    {
+      "order": 16,
+      "slug": "bishops-franklin",
+      "name": "Bishop's Meat and Three",
+      "also_known_as": ["Bishop's Meat & 3"],
+      "address": "3065 Mallory Lane #115, Franklin, TN 37067",
+      "phone": null,
+      "website": "https://www.bishopsmeat3.com",
+      "bucket": "suburb",
+      "municipality": "Franklin",
+      "county": "Williamson",
+      "format": "Meat-and-three",
+      "status": "open",
+      "why_address": "Official Franklin cafeteria. Eater notes this is the Bishop family recipe behind Hattie B's.",
+      "hours": "Mon–Sat 11a–8p. Sun 10:30a–2:30p. Hours from the August 2026 compiled file.",
+      "signature": ["Hattie B's hot chicken plate", "Hot jumbo tenders", "Meat-and-three vegetables", "Homemade desserts"],
+      "context": [
+        "Eater's May 2025 map update adds Franklin's Bishop's Meat and Three as a new hometown-map entry.[1]",
+        "Hattie B's official About page is the primary origin source: in 2007 Nick Bishop Sr. opened Bishop's Meat & 3 as an old-school cafeteria in Franklin. Nick Jr. joined. They put hot chicken on that line, built a spice blend, and by 2011 were selling multiple heats — the idea that became Hattie B's in 2012.[13]",
+        "Bon Appétit tells the same father-son story: hot chicken at the Franklin meat-and-three, then the Midtown shack.[3]",
+        "The compiled file describes a Franklin cafeteria line serving Hattie B's chicken — a way to skip the Midtown queue.[22]"
+      ],
+      "related": [],
+      "source_ids": ["1", "8", "13", "3", "22"]
+    },
+    {
+      "order": 17,
+      "slug": "moores-hendersonville",
+      "name": "Moore's Spicy Fried Chicken",
+      "also_known_as": [],
+      "address": "115 Walton Ferry Rd, Hendersonville, TN 37075",
+      "phone": "(615) 265-8670",
+      "website": null,
+      "bucket": "suburb",
+      "municipality": "Hendersonville",
+      "county": "Sumner",
+      "format": "Restaurant",
+      "status": "listed",
+      "why_address": "Eater suburb standout. Official-looking hours on the Eater venue card (not a brand homepage).",
+      "hours": "Eater venue card (accessed 2026-08-24): typically 11a–7p; Sunday closed. Call (615) 265-8670.[19]",
+      "signature": ["Spicy fried chicken", "Fish", "Brisket", "Sides"],
+      "context": [
+        "Eater's hometown map: whether it is the spicy fried chicken, fish, brisket, or sides, Moore's is “the real deal,” with fans calling it the best hot chicken in Hendersonville — if not Greater Nashville. Run by David Moore. Call ahead; strip-mall waits run long. Address: 115 Walton Ferry Road, Hendersonville, TN 37075.[1][19]",
+        "The August 2026 compiled venue file omitted Moore's as closed or unverifiable. The Eater venue card still lists the Walton Ferry address and a same-day 11a–7p window. This page follows the locked list and the live Eater card, and tells you to call."
+      ],
+      "related": [],
+      "source_ids": ["1", "19"]
+    },
+    {
+      "order": 18,
+      "slug": "macks-smyrna",
+      "name": "Mack's Hot Chicken",
+      "also_known_as": [],
+      "address": "12978 Old Nashville Hwy, Smyrna, TN 37167",
+      "phone": "(615) 768-5477",
+      "website": "https://macks-hot-chicken.business.site/",
+      "bucket": "suburb",
+      "municipality": "Smyrna",
+      "county": "Rutherford",
+      "format": "Restaurant",
+      "status": "open",
+      "why_address": "Eater: former truck, now brick-and-mortar on Old Nashville Highway.",
+      "hours": "Tue–Fri 11a–8p. Sat 12p–6p. Closed Sun–Mon. Hours from the August 2026 compiled file.",
+      "signature": ["Breast quarter", "Jumbo tenders", "Whole jumbo wings", "Mack's Revenge", "Catfish sandwich"],
+      "context": [
+        "Eater: in 2019 the Mack's truck planted permanent roots in Smyrna. Heat runs from plain to Mack's Revenge. Besides traditional meats, there are sides, desserts, and Wild Wednesday specials (hot deviled eggs, hot chicken egg rolls, hot chicken grilled cheese). Pin: 12978 Old Nashville Hwy, Smyrna, TN 37167. Phone (615) 768-5477.[1]",
+        "The compiled file keeps the same address and lists quarters, tenders, jumbo wings, Mack's Revenge, and a catfish sandwich, with plates often cheaper than in-town rooms.[22]"
+      ],
+      "related": [],
+      "source_ids": ["1", "22"]
+    }
+  ]
+}

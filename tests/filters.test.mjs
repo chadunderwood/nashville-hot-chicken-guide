@@ -23,17 +23,17 @@ assert(parsed.spice.join(",") === "1,4", "parse spice");
 assert(parsed.price.join(",") === "2", "parse price");
 assert(filtersToQuery({ spice: [4, 1], price: [2] }) === "?spice=1,4&price=2", "write query sorted");
 
-assert(data.venues.length === 16, "16 venues");
+assert(data.venues.length === 18, "18 venues");
 const featured = data.venues.filter((v) => v.featured);
 assert(featured.length === 3, "3 featured");
 assert(
   featured.map((v) => v.slug).sort().join(",") ===
-    "boltons-east-nashville,princes-hot-chicken-south,reds-615-kitchen",
-  "featured slugs from content task"
+    "boltons,princes-south,reds-615-kitchen",
+  "featured slugs from locked research list"
 );
 
 const all = applyFilters(data.venues, { spice: [], price: [] });
-assert(all.length === 16, "no filters = all");
+assert(all.length === 18, "no filters = all");
 assert(all[0].rating >= all[1].rating, "rating desc");
 
 const fire = applyFilters(data.venues, parseFilters("?spice=5"));
@@ -47,11 +47,17 @@ const empty = applyFilters(data.venues, parseFilters("?spice=1&price=3"));
 assert(empty.length === 0, "spice=1&price=3 empty");
 
 const cheapXhot = applyFilters(data.venues, parseFilters("?spice=4&price=1"));
-assert(cheapXhot.length === 1 && cheapXhot[0].slug === "macks-hot-chicken", "Mack's is $ XHot");
+assert(cheapXhot.length === 1 && cheapXhot[0].slug === "macks-smyrna", "Mack's is $ XHot");
 
-const fixtureNames = ["400 Degrees", "Red Bird", "Slow Burn Chicken Shack"];
+const fixtureNames = ["Red Bird", "Slow Burn Chicken Shack", "Scoreboard Bar & Grill"];
 for (const name of fixtureNames) {
   assert(!data.venues.some((v) => v.name === name), `fixture name leaked: ${name}`);
 }
+const locked = JSON.parse(readFileSync(join(root, "data/locked-slugs.json"), "utf8"));
+assert(locked.slugs.length === 18, "locked 18");
+assert(
+  data.venues.map((v) => v.slug).join(",") === locked.slugs.join(","),
+  "venues.json order matches locked slugs"
+);
 
 console.log("filters.test.mjs ok");

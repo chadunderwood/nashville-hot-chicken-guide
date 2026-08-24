@@ -1,5 +1,5 @@
 import { parseFilters, filtersToQuery, applyFilters, toggleValue } from "./filters.js";
-import { escapeHtml, metaRow, photoWell, venueCard, initChrome } from "./render.js";
+import { escapeHtml, venueCard, initChrome } from "./render.js";
 
 const LIST_QUERY_KEY = "nhc:listQuery";
 
@@ -87,45 +87,39 @@ function initListing(venues) {
   paint();
 }
 
+const SLUG_ALIASES = {
+  "princes-hot-chicken-south": "princes-south",
+  "hattie-bs-midtown": "hattie-bs-melrose",
+  "boltons-east-nashville": "boltons",
+  "four-hundred-degrees": "400-degrees",
+  "bj-hot-chicken-murfreesboro-pike": "bj-hot-chicken-nashville",
+  "helens-jefferson-street": "helens-hot-chicken",
+  "bishops-meat-and-three": "bishops-franklin",
+  "macks-hot-chicken": "macks-smyrna",
+};
+
+function requestedSlug() {
+  const raw = new URLSearchParams(location.search).get("slug");
+  if (!raw) return null;
+  return SLUG_ALIASES[raw] || raw;
+}
+
 function initDetail(venues) {
   const root = document.querySelector("[data-detail]");
   if (!root) return;
-  const slug = new URLSearchParams(location.search).get("slug");
+  const slug = requestedSlug();
   const v = venues.find((row) => row.slug === slug);
+  if (v) {
+    location.replace(`venues/${encodeURIComponent(v.slug)}/`);
+    return;
+  }
   const backQ = sessionStorage.getItem(LIST_QUERY_KEY) || "";
-
-  if (!v) {
-    document.title = "Not found — Nashville Hot Chicken Guide";
-    root.innerHTML = `
+  document.title = "Not found — Nashville Hot Chicken Guide";
+  root.innerHTML = `
       <p><a href="venues.html${escapeHtml(backQ)}">← All venues</a></p>
       <h1>Not found</h1>
       <p class="dek">That venue is not in this guide.</p>
       <p><a class="btn btn-primary" href="venues.html">Back to list</a></p>
-    `;
-    return;
-  }
-
-  document.title = `${v.name} — Nashville Hot Chicken Guide`;
-  const items = (v.signatureItems || []).map((i) => `<li>${escapeHtml(i)}</li>`).join("");
-  const blurb = v.blurb ? `<p class="dek" style="margin-top:16px">${escapeHtml(v.blurb)}</p>` : "";
-  root.innerHTML = `
-      <p><a href="venues.html${escapeHtml(backQ)}">← All venues</a></p>
-      <div class="detail-hero">
-        ${photoWell(v)}
-        <div>
-          <p class="eyebrow">Venue</p>
-          <h1>${escapeHtml(v.name)}</h1>
-          ${metaRow(v)}
-          ${blurb}
-          <p class="meta" style="margin-top:16px"><a href="https://maps.google.com/?q=${encodeURIComponent(v.address)}">${escapeHtml(v.address)}</a></p>
-          <p class="meta">${escapeHtml(v.hours)}</p>
-        </div>
-      </div>
-      <section>
-        <p class="eyebrow">Signature items</p>
-        <h2>What to order</h2>
-        <ul class="sig">${items}</ul>
-      </section>
     `;
 }
 

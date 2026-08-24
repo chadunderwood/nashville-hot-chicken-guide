@@ -21,8 +21,9 @@ const paths = [
   "/js/render.js",
   "/data/venues.json",
   "/schema/venues.schema.json",
+  "/venues/",
 ];
-for (const v of data.venues) paths.push("/venue.html?slug=" + encodeURIComponent(v.slug));
+for (const v of data.venues) paths.push("/venues/" + encodeURIComponent(v.slug) + "/");
 paths.push("/venue.html?slug=does-not-exist");
 
 let fail = 0;

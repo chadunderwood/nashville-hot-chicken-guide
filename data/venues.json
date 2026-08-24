@@ -1,84 +1,15 @@
 {
   "site": {
     "name": "Nashville Hot Chicken Guide",
-    "tagline": "Find your heat. Sixteen verified birds across Greater Nashville.",
-    "about": "Nashville hot chicken is cayenne-lacquered fried chicken on white bread with pickles. The dish is widely credited to Prince's Hot Chicken — a century-old family recipe and a James Beard America's Classic. This site is a practical map, not a tourist checklist: South Nashville originals, East Nashville counters, a West End walk-up window, and a few trucks. Heat is not standardized. If you order spicy at a Thai place, start one level below what the menu calls Hot. Hours and prices were checked against official pages in August 2026 (the research brief asked for Q4 2024; no frozen 2024 dataset was attached). Kitchens sell out. Call ahead."
+    "tagline": "Find your heat. Eighteen verified birds across Greater Nashville.",
+    "about": "Nashville hot chicken is cayenne-lacquered fried chicken on white bread with pickles. The dish is widely credited to Prince's Hot Chicken \u2014 a century-old family recipe and a James Beard America's Classic. This site is a practical map of 18 research-locked rooms: South Nashville originals, East Nashville counters, a West End walk-up window, suburb standouts, and one permanently parked truck. Extra chain doors stay on the parent page. Heat is not standardized. If you order spicy at a Thai place, start one level below what the menu calls Hot. Hours and prices were checked against official pages in August 2026 (the research brief asked for Q4 2024; no frozen 2024 dataset was attached). Kitchens sell out. Call ahead."
   },
   "venues": [
-    {
-      "slug": "princes-hot-chicken-south",
-      "name": "Prince's Hot Chicken",
-      "address": "5814 Nolensville Pike, Nashville, TN 37211",
-      "hours": "Mon–Sat 11a–10p. Closed Sun.",
-      "signatureItems": [
-        "Bone-in hot chicken on white bread",
-        "Hot chicken sandwich",
-        "Chicken tenders",
-        "Coleslaw and crinkle-cut fries"
-      ],
-      "spiceLevel": 4,
-      "avgEntreePrice": 16,
-      "rating": 4.1,
-      "featured": true,
-      "blurb": "The original. James Beard America's Classic. Mild is still serious; XXX Hot is a local dare."
-    },
-    {
-      "slug": "hattie-bs-midtown",
-      "name": "Hattie B's Hot Chicken",
-      "address": "112 19th Ave S, Nashville, TN 37203",
-      "hours": "Sun–Thu 10:45a–10p. Fri–Sat 10:45a–12a.",
-      "signatureItems": [
-        "Hot chicken sandwich",
-        "Bone-in quarter and half bird",
-        "Pimento mac and cheese",
-        "Dirty Bird Fries",
-        "Banana pudding"
-      ],
-      "spiceLevel": 3,
-      "avgEntreePrice": 16.5,
-      "rating": 4.4,
-      "featured": false,
-      "blurb": "2012 Midtown shop that took the dish national. Medium is the tourist default; expect a line."
-    },
-    {
-      "slug": "boltons-east-nashville",
-      "name": "Bolton's Famous Hot Chicken & Fish",
-      "address": "624 Main St, Nashville, TN 37206",
-      "hours": "Sun–Thu 11a–8p. Fri–Sat 11a–10:30p.",
-      "signatureItems": [
-        "Leg quarter on white bread",
-        "Hot catfish",
-        "Wings",
-        "Chicken on a stick"
-      ],
-      "spiceLevel": 5,
-      "avgEntreePrice": 15,
-      "rating": 4.6,
-      "featured": true,
-      "blurb": "East Nashville family recipe. Official site warns Mild still packs a punch."
-    },
-    {
-      "slug": "pepperfire",
-      "name": "Pepperfire Hot Chicken",
-      "address": "5104 C Centennial Blvd, Nashville, TN 37209",
-      "hours": "Tue–Sat 11a–9p. Closed Sun–Mon.",
-      "signatureItems": [
-        "Tender Royale",
-        "Barn Burner half chicken",
-        "Hot chicken sandwich",
-        "Green chili mac and cheese"
-      ],
-      "spiceLevel": 4,
-      "avgEntreePrice": 15.5,
-      "rating": 4.7,
-      "featured": false,
-      "blurb": "Nations counter since 2010. Tender Royale is tenders on fried grilled cheese."
-    },
     {
       "slug": "reds-615-kitchen",
       "name": "Red's 615 Kitchen",
       "address": "115 27th Ave N, Nashville, TN 37203",
-      "hours": "Wed–Thu 11a–3p. Fri 11a–4p. Sat 11a–6p. Sun 11a–4p. Closed Mon–Tue.",
+      "hours": "Wed\u2013Thu 11a\u20133p. Fri 11a\u20134p. Sat 11a\u20136p. Sun 11a\u20134p. Closed Mon\u2013Tue.",
       "signatureItems": [
         "Hot chicken crunchwrap",
         "Boneless thighs and tenders",
@@ -95,9 +26,9 @@
       "slug": "brave-idiot",
       "name": "Brave Idiot",
       "address": "922 Main St, Nashville, TN 37206",
-      "hours": "Thu–Fri 3p–8p. Sat 12p–5p. Sun 11a–3p. Closed Mon–Wed.",
+      "hours": "Thu\u2013Fri 3p\u20138p. Sat 12p\u20135p. Sun 11a\u20133p. Closed Mon\u2013Wed.",
       "signatureItems": [
-        "Hot chicken sandwich (levels 1–10)",
+        "Hot chicken sandwich (levels 1\u201310)",
         "Chicken tenders",
         "Smashburgers",
         "House pimento cheese"
@@ -109,10 +40,10 @@
       "blurb": "Truck behind No Quarter. Official site: first-timers stay at or under level 7."
     },
     {
-      "slug": "four-hundred-degrees",
-      "name": "400 Degrees Hot Chicken",
+      "slug": "400-degrees",
+      "name": "400 Degrees",
       "address": "3704 Clarksville Pike, Nashville, TN 37218",
-      "hours": "Tue–Fri 11a–3p. Closed Sat–Mon.",
+      "hours": "Tue\u2013Fri 11a\u20133p. Closed Sat\u2013Mon.",
       "signatureItems": [
         "Leg quarter",
         "Breast quarter",
@@ -123,34 +54,102 @@
       "avgEntreePrice": 13,
       "rating": 4.1,
       "featured": false,
-      "blurb": "North Nashville shop by Aqui Hines. Heat runs 0–800 degrees; 200 is a real medium."
+      "blurb": "North Nashville shop by Aqui Hines. Heat runs 0\u2013800 degrees; 200 is a real medium."
     },
     {
-      "slug": "party-fowl-donelson",
-      "name": "Party Fowl",
-      "address": "2620 Lebanon Pike, Nashville, TN 37214",
-      "hours": "Mon–Thu 11a–9p. Fri 11a–10p. Sat 10a–10p. Sun 10a–9p.",
+      "slug": "boltons",
+      "name": "Bolton's Famous Hot Chicken & Fish",
+      "address": "624 Main St, Nashville, TN 37206",
+      "hours": "Sun\u2013Thu 11a\u20138p. Fri\u2013Sat 11a\u201310:30p.",
       "signatureItems": [
-        "Nashville Hot half bird",
-        "Hot Chicken N' Cheddar",
-        "Hot chicken poutine",
-        "Boozy slushies"
+        "Leg quarter on white bread",
+        "Hot catfish",
+        "Wings",
+        "Chicken on a stick"
+      ],
+      "spiceLevel": 5,
+      "avgEntreePrice": 15,
+      "rating": 4.6,
+      "featured": true,
+      "blurb": "East Nashville family recipe. Official site warns Mild still packs a punch."
+    },
+    {
+      "slug": "hattie-bs-melrose",
+      "name": "Hattie B's Hot Chicken",
+      "address": "2222 8th Ave S, Nashville, TN 37204",
+      "hours": "Confirm on hattieb.com before you go. The August 2026 compiled file published Midtown hours (Sun\u2013Thu 10:45a\u201310p, Fri\u2013Sat 10:45a\u201312a), not a Melrose-only grid.",
+      "signatureItems": [
+        "Hot chicken sandwich",
+        "Bone-in quarter and half bird",
+        "Pimento mac and cheese",
+        "Dirty Bird Fries",
+        "Banana pudding"
       ],
       "spiceLevel": 3,
-      "avgEntreePrice": 18,
-      "rating": 4.2,
+      "avgEntreePrice": 16.5,
+      "rating": 4.4,
       "featured": false,
-      "blurb": "Full-service Donelson room near BNA. Heat through Poultrygeist, plus brunch and TVs."
+      "blurb": "2012 Midtown shop that took the dish national. Medium is the tourist default; expect a line."
     },
     {
-      "slug": "bj-hot-chicken-murfreesboro-pike",
+      "slug": "princes-south",
+      "name": "Prince's Hot Chicken South",
+      "address": "5814 Nolensville Pike, Nashville, TN 37211",
+      "hours": "Mon\u2013Sat 11a\u201310p. Closed Sunday.",
+      "signatureItems": [
+        "Bone-in hot chicken on white bread",
+        "Hot chicken sandwich",
+        "Chicken tenders",
+        "Coleslaw and crinkle-cut fries"
+      ],
+      "spiceLevel": 4,
+      "avgEntreePrice": 16,
+      "rating": 4.1,
+      "featured": true,
+      "blurb": "The original. James Beard America's Classic. Mild is still serious; XXX Hot is a local dare."
+    },
+    {
+      "slug": "pepperfire",
+      "name": "Pepperfire",
+      "address": "5104 Centennial Blvd, Nashville, TN 37209",
+      "hours": "Tuesday\u2013Saturday 11a\u20139p. Closed Sunday\u2013Monday.",
+      "signatureItems": [
+        "Tender Royale",
+        "Barn Burner half chicken",
+        "Hot chicken sandwich",
+        "Green chili mac and cheese"
+      ],
+      "spiceLevel": 4,
+      "avgEntreePrice": 15.5,
+      "rating": 4.7,
+      "featured": false,
+      "blurb": "Nations counter since 2010. Tender Royale is tenders on fried grilled cheese."
+    },
+    {
+      "slug": "lillys-hot-chicken",
+      "name": "Lilly's Hot Chicken",
+      "address": "900 Rosa L Parks Blvd, Nashville, TN 37219",
+      "hours": "Follows Farmers' Market stall hours.",
+      "signatureItems": [
+        "Fried leg quarters",
+        "Crispy cayenne skin pieces"
+      ],
+      "spiceLevel": 4,
+      "avgEntreePrice": 14,
+      "rating": 4.0,
+      "featured": false,
+      "blurb": "Farmers' Market stall. Infatuation #8. Heat above the first rung lasts."
+    },
+    {
+      "slug": "bj-hot-chicken-nashville",
       "name": "BJ Hot Chicken",
       "address": "818 Murfreesboro Pike, Nashville, TN 37217",
-      "hours": "Daily 11a–9p.",
+      "hours": "Daily 11a\u20139p.",
       "signatureItems": [
         "Hot chicken plates",
         "Tenders",
-        "Party packs"
+        "Party packs",
+        "Hot catfish sandwich"
       ],
       "spiceLevel": 3,
       "avgEntreePrice": 13.5,
@@ -159,10 +158,10 @@
       "blurb": "Family-owned since 2017. Approachable neighborhood heat, not a Prince's clone."
     },
     {
-      "slug": "helens-jefferson-street",
+      "slug": "helens-hot-chicken",
       "name": "Helen's Hot Chicken",
-      "address": "1801 Jefferson St #101, Nashville, TN 37208",
-      "hours": "Mon–Thu 11a–8p. Fri–Sat 11a–9p. Sun 11a–5p.",
+      "address": "1801 Jefferson St Ste 101, Nashville, TN 37208",
+      "hours": "Sun 11a\u20135p. Mon\u2013Thu 11a\u20138p. Fri\u2013Sat 11a\u20139p.",
       "signatureItems": [
         "Leg quarter on white bread",
         "Hot chicken sandwich",
@@ -176,10 +175,75 @@
       "blurb": "Jefferson Street counter near Fisk. Hot is plenty; Helen's Revenge is reaper paste. Ratings split by source."
     },
     {
+      "slug": "slow-burn-nashville",
+      "name": "Slow Burn Hot Chicken",
+      "address": "614 18th Ave N, Nashville, TN 37203",
+      "hours": "Not published on the",
+      "signatureItems": [
+        "Hot chicken",
+        "Hot fish",
+        "Hot chicken breakfast burritos (historic menu note)"
+      ],
+      "spiceLevel": 3,
+      "avgEntreePrice": 15,
+      "rating": 3.8,
+      "featured": false,
+      "blurb": "Current Eater pin at 614 18th Ave N. Call before you drive."
+    },
+    {
+      "slug": "subculture-nolensville",
+      "name": "Subculture Urban Cuisine and Cafe",
+      "address": "5737 Nolensville Pike, Nashville, TN 37211",
+      "hours": "Permanently closed at this address.",
+      "signatureItems": [
+        "Hot chicken",
+        "Hot chicken ramen",
+        "Hot chicken taco",
+        "Hot chicken and waffles"
+      ],
+      "spiceLevel": 3,
+      "avgEntreePrice": 15,
+      "rating": 4.0,
+      "featured": false,
+      "blurb": "Eater original. Official site marks 5737 Nolensville Pike permanently closed."
+    },
+    {
+      "slug": "granddaddys-joelton",
+      "name": "Granddaddy's Famous Hot Chicken",
+      "address": "5546 Clarksville Pike, Joelton, TN 37080",
+      "hours": "Official homepage advertises takeout and dine-in but does not print a grid. Call or text (615) 544-4553.",
+      "signatureItems": [
+        "Scratch-made plates",
+        "Hot chicken (official menu via order portal)"
+      ],
+      "spiceLevel": 3,
+      "avgEntreePrice": 15,
+      "rating": 3.7,
+      "featured": false,
+      "blurb": "Joelton (Davidson County) shop on the official site. Call or text first."
+    },
+    {
+      "slug": "party-fowl-donelson",
+      "name": "Party Fowl",
+      "address": "2620 Lebanon Pike, Nashville, TN 37214",
+      "hours": "Mon\u2013Thu 11a\u20139p. Fri 11a\u201310p. Sat 10a\u201310p. Sun 10a\u20139p.",
+      "signatureItems": [
+        "Nashville Hot half bird",
+        "Hot Chicken N' Cheddar",
+        "Hot chicken poutine",
+        "Boozy slushies"
+      ],
+      "spiceLevel": 3,
+      "avgEntreePrice": 18,
+      "rating": 4.2,
+      "featured": false,
+      "blurb": "Full-service Donelson room near BNA. Heat through Poultrygeist, plus brunch and TVs."
+    },
+    {
       "slug": "waldos-germantown",
-      "name": "Waldo's Chicken & Beer",
-      "address": "1120 4th Ave N Suite 103, Nashville, TN 37208",
-      "hours": "Sun–Thu 11a–9p. Fri–Sat 11a–10p.",
+      "name": "Waldo's Chicken and Beer",
+      "address": "1120 4th Ave N Ste 103, Nashville, TN 37208",
+      "hours": "Sun\u2013Thu 11a\u20139p. Fri\u2013Sat 11a\u201310p.",
       "signatureItems": [
         "Hot chicken sandwich",
         "Southern fried quarter",
@@ -193,10 +257,10 @@
       "blurb": "Germantown patio bird with draft beer. Hot chicken is one lane, not the whole menu."
     },
     {
-      "slug": "bishops-meat-and-three",
+      "slug": "bishops-franklin",
       "name": "Bishop's Meat and Three",
       "address": "3065 Mallory Lane #115, Franklin, TN 37067",
-      "hours": "Mon–Sat 11a–8p. Sun 10:30a–2:30p.",
+      "hours": "Mon\u2013Sat 11a\u20138p. Sun 10:30a\u20132:30p.",
       "signatureItems": [
         "Hattie B's hot chicken plate",
         "Hot jumbo tenders",
@@ -207,47 +271,30 @@
       "avgEntreePrice": 15,
       "rating": 4.0,
       "featured": false,
-      "blurb": "Franklin cafeteria line serving Hattie B's chicken — skip the Midtown queue."
+      "blurb": "Franklin cafeteria line serving Hattie B's chicken \u2014 skip the Midtown queue."
     },
     {
-      "slug": "hurts-hot-chicken",
-      "name": "Hurt's Hot Chicken",
-      "address": "3288 S Mt Juliet Rd, Hermitage, TN 37076",
-      "hours": "Mon–Tue 10a–8p. Wed 1p–8p. Thu 2p–8p. Fri 11a–8p. Sun 2p–7p. Closed Sat.",
+      "slug": "moores-hendersonville",
+      "name": "Moore's Spicy Fried Chicken",
+      "address": "115 Walton Ferry Rd, Hendersonville, TN 37075",
+      "hours": "Eater venue card (accessed 2026-08-24): typically 11a\u20137p; Sunday closed. Call (615) 265-8670.[19]",
       "signatureItems": [
-        "Hot chicken gyro",
-        "Jumbo tenders",
-        "Hot shrimp",
-        "Hot chicken cheese fries"
+        "Spicy fried chicken",
+        "Fish",
+        "Brisket",
+        "Sides"
       ],
       "spiceLevel": 4,
-      "avgEntreePrice": 14,
+      "avgEntreePrice": 13,
       "rating": 4.5,
       "featured": false,
-      "blurb": "Trailer usually at the Dollar General lot. Confirm the day's pin before you drive."
+      "blurb": "Eater suburb standout in Hendersonville. Strip-mall waits run long."
     },
     {
-      "slug": "scoreboard-opry",
-      "name": "Scoreboard Bar & Grill",
-      "address": "2408 Music Valley Dr, Nashville, TN 37214",
-      "hours": "Mon–Sat 11a–3a. Sun 10a–12a.",
-      "signatureItems": [
-        "Hot chicken tenders",
-        "Hot chicken and waffles",
-        "Hot chicken tacos",
-        "Hot chicken sliders"
-      ],
-      "spiceLevel": 2,
-      "avgEntreePrice": 16,
-      "rating": 3.4,
-      "featured": false,
-      "blurb": "Late-night Music Valley bar bird. Useful near the Opry, not a pilgrimage shack."
-    },
-    {
-      "slug": "macks-hot-chicken",
+      "slug": "macks-smyrna",
       "name": "Mack's Hot Chicken",
       "address": "12978 Old Nashville Hwy, Smyrna, TN 37167",
-      "hours": "Tue–Fri 11a–8p. Sat 12p–6p. Closed Sun–Mon.",
+      "hours": "Tue\u2013Fri 11a\u20138p. Sat 12p\u20136p. Closed Sun\u2013Mon.",
       "signatureItems": [
         "Breast quarter",
         "Jumbo tenders",
@@ -260,23 +307,6 @@
       "rating": 4.7,
       "featured": false,
       "blurb": "Smyrna storefront that started as a truck. Quarters and tenders land under most in-town plates."
-    },
-    {
-      "slug": "party-fowl-vanderbilt",
-      "name": "Party Fowl Vanderbilt",
-      "address": "2031 Broadway, Nashville, TN 37203",
-      "hours": "Daily 11a–10p (confirm; official visit page lists the address, not a full grid).",
-      "signatureItems": [
-        "Nashville Hot half bird",
-        "Hot chicken handhelds",
-        "Boozy slushies",
-        "Southern sides"
-      ],
-      "spiceLevel": 3,
-      "avgEntreePrice": 18,
-      "rating": 4.0,
-      "featured": false,
-      "blurb": "Midtown/Vandy Party Fowl. Same heat ladder as Donelson, different address."
     }
   ]
 }

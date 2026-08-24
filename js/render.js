@@ -43,8 +43,12 @@ export function photoWell(v) {
   return `<div class="photo-well" data-spice="${v.spiceLevel}" aria-hidden="true">${escapeHtml(initials(v.name))}</div>`;
 }
 
+export function venueHref(slug) {
+  return `venues/${encodeURIComponent(slug)}/`;
+}
+
 export function venueCard(v) {
-  return `<a class="card" href="venue.html?slug=${encodeURIComponent(v.slug)}">
+  return `<a class="card" href="${venueHref(v.slug)}">
       ${photoWell(v)}
       <div class="card-body">
         <h3>${escapeHtml(v.name)}</h3>
