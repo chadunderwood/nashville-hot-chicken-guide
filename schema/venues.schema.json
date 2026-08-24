@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hotchicken.local/schema/venues.schema.json",
+  "title": "Nashville Hot Chicken Guide content",
+  "type": "object",
+  "required": ["site", "venues"],
+  "additionalProperties": false,
+  "properties": {
+    "site": {
+      "type": "object",
+      "required": ["name", "tagline", "about"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "const": "Nashville Hot Chicken Guide" },
+        "tagline": { "type": "string", "minLength": 8, "maxLength": 120 },
+        "about": { "type": "string", "minLength": 80, "maxLength": 900 }
+      }
+    },
+    "venues": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 20,
+      "items": { "$ref": "#/$defs/venue" },
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "venue": {
+      "type": "object",
+      "required": [
+        "slug",
+        "name",
+        "address",
+        "hours",
+        "signatureItems",
+        "spiceLevel",
+        "avgEntreePrice",
+        "rating"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "URL id for /venues/{slug}/"
+        },
+        "name": { "type": "string", "minLength": 2 },
+        "address": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Single-line street address, Nashville TN"
+        },
+        "hours": {
+          "type": "string",
+          "minLength": 4,
+          "description": "Human-readable hours, e.g. 'Tue–Sat 11a–8p. Closed Sun–Mon.'"
+        },
+        "signatureItems": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": { "type": "string", "minLength": 2 }
+        },
+        "spiceLevel": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Guide-assigned typical order heat, not the menu's top available."
+        },
+        "avgEntreePrice": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 80,
+          "description": "USD. Price tier is derived: <13 $, 13–17.99 $$, >=18 $$$."
+        },
+        "rating": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Aggregate public rating, one decimal when displayed."
+        },
+        "blurb": {
+          "type": "string",
+          "maxLength": 280,
+          "description": "Optional one-liner for the detail page."
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "If true, eligible for Home 'Tonight's picks'. At most 3 true."
+        }
+      }
+    }
+  }
+}
